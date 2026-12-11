@@ -14,6 +14,16 @@ FastAPI backend, one hand-written HTML/CSS/JS frontend, no build step.
 
 ---
 
+## Screenshots
+
+**Pick a time window**
+
+![Pick a time window](docs/screenshots/start.jpg)
+
+**Live Product Hunt launches with domains, rating and contact (names masked)**
+
+![Live Product Hunt launches with domains, rating and contact (names masked)](docs/screenshots/results.jpg)
+
 ## Setup
 
 Requires **Python 3.11+**.
